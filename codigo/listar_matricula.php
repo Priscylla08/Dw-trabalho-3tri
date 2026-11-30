@@ -84,3 +84,4 @@ session_start();
 </body>
 
 </html>
+Exibindo listar_matricula.php…
