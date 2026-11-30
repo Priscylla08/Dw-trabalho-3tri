@@ -9,14 +9,13 @@
 <body>
 
 <form action="salvar_aluno.php" method="POST" enctype="multipart/form-data">
-         
-        <label>Nome:</label>
+    
         Nome do aluno: <br>
         <input type="text" name="nome"><br><br>
-
+        
         E-mail: <br>
         <input type="email" name="email"><br><br>
-
+        
         Senha: <br>
         <input type="password" name="senha"><br><br>
 
