@@ -1,37 +1,37 @@
 <?php
+session_start();
+
 require_once "conexao.php";
 
 $email = $_POST['email'];
-$nome = $_POST['nome'];
+$senha = $_POST['senha'];
 
-$sql = "select * from aluno WHERE email = ?";
+$sql = "SELECT * FROM aluno WHERE email = ? AND senha = ?";
+
 $comando = mysqli_prepare($conexao, $sql);
 
-mysqli_stmt_bind_param($comando, "s", $email);
+mysqli_stmt_bind_param($comando, "ss", $email, $senha);
+
 mysqli_stmt_execute($comando);
 
 $resultado = mysqli_stmt_get_result($comando);
-$quantidade = mysqli_num_rows($resultado);
 
-if ($quantidade == 1) {
-    $linha = mysqli_fetch_array($resultado);
-    $email_banco = $linha['email'];
+if (mysqli_num_rows($resultado) > 0) {
 
-    if (password_verify($email, $email_banco)) {
-        $nome = $linha['nome'];
-        $email = $linha['email'];
-        $idaluno = $linha['idaluno'];
-        // $foto = $linha['foto'];
+    $aluno = mysqli_fetch_assoc($resultado);
 
-        session_start();
-        $_SESSION['email'] = $email;
-        $_SESSION['nome'] = $nome;
-        $_SESSION['idaluno'] = $idaluno;
+    $_SESSION['aluno_id'] = $aluno['id_aluno'];
+    $_SESSION['aluno_nome'] = $aluno['nome'];
+    $_SESSION['aluno_email'] = $aluno['email'];
+    $_SESSION['aluno_senha'] = $aluno['senha'];
 
-        header("Location: principal.php");
-    } else {
-        header("Location: index.php?erro=login&email=$email");
-    }
+    header("Location: home.php");
+
 } else {
-    header("Location: index.php?erro=login&email=$email");
+
+    header("Location: index.php");
+
 }
+
+exit();
+?>
