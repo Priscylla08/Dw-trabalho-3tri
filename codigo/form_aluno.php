@@ -7,13 +7,16 @@
 </head>
 <body>
 
-    <form action="salvar_curso.php" method="POST" enctype="multipart/form-data">
+    <form action="salvar_aluno.php" method="POST" enctype="multipart/form-data">
     
         Nome do aluno: <br>
         <input type="text" name="nome"><br><br>
 
         E-mail: <br>
         <input type="email" name="email"><br><br>
+
+        Senha: <br>
+        <input type="password" name="senha"><br><br>
 
         Data de nascimento: <br>
         <input type="date" name="data_nascimento"><br><br>
@@ -27,6 +30,6 @@
         <input type="submit" value="Salvar">
 
     </form>
-       <a href="form_curso.php">Não tenho cadastro.</a>
+       <a href="index.php">Não tenho cadastro.</a>
 </body>
 </html>
