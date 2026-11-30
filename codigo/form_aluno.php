@@ -4,12 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>cadastro aluno</title>
-      <link rel="stylesheet" href="style.css">
+      
 </head>
 <body>
 
 <form action="salvar_aluno.php" method="POST" enctype="multipart/form-data">
-          
+         
+        <label>Nome:</label>
         Nome do aluno: <br>
         <input type="text" name="nome"><br><br>
 
