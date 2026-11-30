@@ -39,24 +39,47 @@ input, select, textarea {
     box-sizing: border-box;
 }
 
-/* Botão */
-button {
-    width: 100%;
-    padding: 12px;
-    background-color: #007bff;
-    color: white;
-    border: none;
-    border-radius: 5px;
+/* BOTÃO 6 - Outline */
+.btn6 {
+    padding: 10px 20px;
+    background: transparent;
+    color: #db6934;
+    border: 2px solid #dba134;
     cursor: pointer;
+    transition: .3s;
 }
 
-/* Efeito do botão */
-button:hover {
-    background-color: #0056b3;
+.btn6:hover {
+    background: #3498db;
+    color: white;
 }
 
 /* Foco nos campos */
 input:focus, textarea:focus, select:focus {
     outline: none;
     border-color: #007bff;
+}
+
+.date3 {
+
+    padding: 12px;
+
+    border: 2px solid #3498db;
+
+    border-radius: 30px;
+
+    transition: .3s;
+
+}
+
+/* Quando o usuário clicar */
+
+.date3:focus {
+
+    /* Remove a borda azul do navegador */
+    outline: none;
+
+    /* Sombra azul */
+    box-shadow: 0 0 15px #3498db;
+
 }
