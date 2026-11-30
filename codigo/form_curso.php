@@ -1,3 +1,11 @@
+<?php
+session_start();
+
+if (!isset($_SESSION['aluno_id'])) {
+    header("Location: index.php");
+    exit();
+}
+?>
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
@@ -10,17 +18,19 @@
     <form action="salvar_curso.php" method="POST">
 
         Nome do curso: <br>
-           <input type="checkbox" name="nome_curso" value="informatica">
-            Informática
-            <br>
-            <input type="checkbox" name="nome_curso" value="meio ambiente">
-            Meio Ambiente
-            <br>
-            <input type="checkbox" name="nome_curso" value="agropecuaria">
-            Agropecuaria
-            <br>
-            Carga horária: <br>
-        <input type="time" name="carga_horaria"><br><br>
+
+        <input type="checkbox" name="informatica" value="Informática"> Informática
+        <br>
+
+        <input type="checkbox" name="meio_ambiente" value="Meio Ambiente"> Meio Ambiente
+        <br>
+
+        <input type="checkbox" name="agropecuaria" value="Agropecuária"> Agropecuária
+        <br><br>
+
+        Carga horária: <br>
+        <input type="number" name="carga_horaria" min="1" required>
+        <br><br>
 
         <input type="submit" value="Salvar">
 

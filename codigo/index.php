@@ -9,8 +9,8 @@
     <form action="verificar_login.php" method="post">
         E-mail: <br>
         <input type="text" name="email"> <br>
-        nome: <br>
-        <input type="text" name="nome"> <br>
+        Senha: <br>
+        <input type="password" name="senha"> <br> 
 
         <input type="submit" value="Logar">
     </form>
