@@ -31,6 +31,6 @@
         <input type="submit" value="Salvar">
 
     </form>
-       <a href="index.php">Não tenho cadastro.</a>
+       <a href="index.php"> já tenho cadastro.</a>
 </body>
 </html>
