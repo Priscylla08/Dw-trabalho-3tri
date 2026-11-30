@@ -11,30 +11,7 @@ if (!isset($_SESSION['aluno_id'])) {
 <head>
     <meta charset="UTF-8">
     <title>Lista de alunos</title>
-
-    <style>
-        .alunos {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 20px;
-        }
-
-        .aluno {
-            width: 250px;
-            padding: 15px;
-            border: 1px solid;
-            border-color: #ccc;
-            border-radius: 10px;
-            text-align: center;
-        }
-
-        .aluno img {
-            width: 120px;
-            height: 120px;
-            border-radius: 50%;
-            object-fit: cover;
-        }
-    </style>
+     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 

@@ -35,5 +35,5 @@ if (isset($_POST['agropecuaria'])) {
 }
 
 header("Location: home.php");
-exit();
+exit();  
 ?>
