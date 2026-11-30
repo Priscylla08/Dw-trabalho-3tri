@@ -1,16 +1,29 @@
 <?php
 require_once "conexao.php";
 
+if (!isset($_POST['id_aluno'])) {
+    die("Erro: ID do aluno não foi enviado!");
+}
+
+$id = $_POST['id_aluno'];
+
 $nome = $_POST['nome'];
 $email = $_POST['email'];
 $data_nascimento = $_POST['data_nascimento'];
+$senha = $_POST['senha'];
 
-if ($_FILES['foto_aluno']['name'] != "") {
-
+if (isset($_FILES['foto_aluno']) && $_FILES['foto_aluno']['error'] == 0) {
+    
     $foto_aluno = $_FILES['foto_aluno']['name'];
     $temporario = $_FILES['foto_aluno']['tmp_name'];
 
-    move_uploaded_file($temporario, "foto_aluno/" . $foto_aluno);
+    $extensao = pathinfo($nome_arquivo, PATHINFO_EXTENSION);
+
+    $foto_aluno = uniqid() . "." . $extensao;
+
+    $caminho_destino = "foto_aluno/" . $foto_aluno;
+
+    move_uploaded_file($temporario, $caminho_destino);
 
     $sql = "UPDATE aluno SET nome = ?, email = ?, data_nascimento = ?, foto_aluno = ? WHERE id_aluno = ?";
 
