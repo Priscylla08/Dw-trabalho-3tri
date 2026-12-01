@@ -31,7 +31,6 @@ mysqli_stmt_close($comando);
 
     <form action="salvar_edicao_curso.php" method="POST">
         
-         id_curso: <br>
         
         <input type="hidden" name="id_curso" value="<?php echo $id; ?>">
 

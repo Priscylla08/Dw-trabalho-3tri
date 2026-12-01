@@ -15,7 +15,8 @@ if (!isset($_SESSION['aluno_id'])) {
 </head>
 <body>
 
-    <h2>Lista de alunos</h2>
+   
+<h2>Lista de alunos</h2>
 
     <div class="alunos">
 
