@@ -19,13 +19,13 @@ if (!isset($_SESSION['aluno_id'])) {
 
         Nome do curso: <br>
 
-        <input type="checkbox" name="informatica" value="Informática"> Informática
+        <input type="checkbox" name="informatica" value="informática"> Informática
         <br>
 
-        <input type="checkbox" name="meio_ambiente" value="Meio Ambiente"> Meio Ambiente
+        <input type="checkbox" name="meio_ambiente" value="meio_ambiente"> Meio Ambiente
         <br>
 
-        <input type="checkbox" name="agropecuaria" value="Agropecuária"> Agropecuária
+        <input type="checkbox" name="agropecuaria" value="agropecuária"> Agropecuária
         <br><br>
 
         Carga horária: <br>
