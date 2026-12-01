@@ -8,7 +8,7 @@
 </head>
 <body>
 
-<form action="salvar_aluno.php" method="POST" enctype="multipart/form-data">
+<form action="salvar_edicao_aluno.php" method="POST" enctype="multipart/form-data">
     
         Nome do aluno: <br>
         <input type="text" name="nome"><br><br>
@@ -29,10 +29,10 @@
         <input type="file" name="foto_aluno"><br><br>
 
         <input type="submit" value="Salvar">
-         
-        
-    
-    </form>
+            
+    <input type="hidden" name="id_aluno" value="<?php echo $aluno['id_aluno'];?>">
+   
+       </form>
        <a href="index.php"> já tenho cadastro.</a>
 </body>
 </html>

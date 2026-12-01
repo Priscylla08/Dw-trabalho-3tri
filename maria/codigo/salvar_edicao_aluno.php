@@ -12,7 +12,7 @@ $email = $_POST['email'];
 $data_nascimento = $_POST['data_nascimento'];
 $senha = $_POST['senha'];
 
-if (isset($_FILES['foto_aluno']) && $_FILES['foto_aluno']['error'] == 0) {
+if (isset($_FILES['foto_aluno']) && $_FILES['foto_aluno']['error'] == 1) {
     
     $foto_aluno = $_FILES['foto_aluno']['name'];
     $temporario = $_FILES['foto_aluno']['tmp_name'];
