@@ -39,6 +39,8 @@ mysqli_stmt_close($comando);
 
     <form action="salvar_edicao_aluno.php" method="POST" enctype="multipart/form-data">
 
+    <input type="hidden" name="id_aluno" value="<?php echo $aluno['id_aluno']; ?>">
+
         Nome: <br>
         <input type="text" name="nome" value="<?php echo $aluno['nome']; ?>" required>
         <br><br>
