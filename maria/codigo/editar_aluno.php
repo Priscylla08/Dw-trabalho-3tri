@@ -38,8 +38,8 @@ mysqli_stmt_close($comando);
     <h2>Editar aluno</h2>
 
     <form action="salvar_edicao_aluno.php" method="POST" enctype="multipart/form-data">
-
-    <input type="hidden" name="id_aluno" value="<?php echo $aluno['id_aluno']; ?>">
+ 
+        <input type="hidden" name="id" value="<?php echo $id; ?>">
 
         Nome: <br>
         <input type="text" name="nome" value="<?php echo $aluno['nome']; ?>" required>
@@ -59,10 +59,6 @@ mysqli_stmt_close($comando);
 
         Nova foto: <br>
         <input type="file" name="foto_aluno">
-        <br><br>
-
-        Senha: <br>
-        <input type="password" name="senha" placeholder="Digite uma nova senha">
         <br><br>
 
         <input type="submit" value="Salvar alterações">
