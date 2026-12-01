@@ -1,7 +1,6 @@
 <?php
 require_once "conexao.php";
 
-
 $nome = $_POST['nome_curso'];
 $carga_horaria = $_POST['carga_horaria'];
 
