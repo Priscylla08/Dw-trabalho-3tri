@@ -15,18 +15,35 @@ if (!isset($_SESSION['aluno_id'])) {
 </head>
 <body>
 
-   
-<h2>Lista de alunos</h2>
+    <h2>Lista de alunos</h2>
+
+     <form method="GET" action="listar_aluno.php">
+    <input type="text" name="busca" placeholder="Pesquisar aluno pelo nome..."
+    value="<?php echo isset($_GET['busca']) ? htmlspecialchars($_GET['busca']) : ''; ?>">
+
+    <input type="submit" value="Pesquisar">
+    <a href="listar_aluno.php">Limpar</a>
+    </form>
+
+    <br>
 
     <div class="alunos">
 
         <?php
         require_once "conexao.php";
 
-        $sql = "SELECT * FROM aluno";
+        $busca = isset($_GET['busca']) ? $_GET['busca'] : '';
+
+        $sql = "SELECT * FROM aluno WHERE nome LIKE ?";
 
         $comando = mysqli_prepare($conexao, $sql);
+
+        $busca_nome = "%" . $busca . "%";
+
+        mysqli_stmt_bind_param($comando, "s", $busca_nome);
+ 
         mysqli_stmt_execute($comando);
+
         $alunos = mysqli_stmt_get_result($comando);
 
         while ($aluno = mysqli_fetch_array($alunos)) {
