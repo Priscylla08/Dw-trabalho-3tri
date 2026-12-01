@@ -17,7 +17,7 @@
         <input type="email" name="email"><br><br>
         
         Senha: <br>
-        <input type="password_hash" name="senha"><br><br>
+        <input type="password" name="senha"><br><br>
 
         Data de nascimento: <br>
         <input type="date" name="data_nascimento"><br><br>
