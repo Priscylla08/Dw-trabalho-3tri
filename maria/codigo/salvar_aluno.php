@@ -8,7 +8,7 @@ $data_nascimento = $_POST['data_nascimento'];
 
 $novo_nome = "";
 
-if (isset($_FILES['foto_aluno']) && $_FILES['foto_aluno']['error'] == 1) {
+if (isset($_FILES['foto_aluno']) && $_FILES['foto_aluno']['error'] == 0) {
 
     $nome_arquivo = $_FILES['foto_aluno']['name'];
     $caminho_temporario = $_FILES['foto_aluno']['tmp_name'];

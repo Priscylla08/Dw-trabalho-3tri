@@ -63,7 +63,7 @@ mysqli_stmt_close($comando);
         <input type="password" name="senha" placeholder="Digite uma nova senha">
         <br><br>
 
-        <input type="submit" value="Salvar alteração">
+        <input type="submit" value="Salvar alterações">
 
     </form>
 

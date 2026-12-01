@@ -1,23 +1,16 @@
 <?php
 require_once "conexao.php";
 
-if (!isset($_POST['id_aluno'])) {
-    die("Erro: ID do aluno não foi enviado!");
-}
-
-$id = $_POST['id_aluno'];
-
 $nome = $_POST['nome'];
 $email = $_POST['email'];
 $data_nascimento = $_POST['data_nascimento'];
-$senha = $_POST['senha'];
 
-if (isset($_FILES['foto_aluno']) && $_FILES['foto_aluno']['error'] == 1) {
-    
+if (isset($_FILES['foto_aluno']) && $_FILES['foto_aluno']['error'] == 0) {
+
     $foto_aluno = $_FILES['foto_aluno']['name'];
     $temporario = $_FILES['foto_aluno']['tmp_name'];
 
-    $extensao = pathinfo($nome_arquivo, PATHINFO_EXTENSION);
+    $extensao = pathinfo($foto_aluno, PATHINFO_EXTENSION);
 
     $foto_aluno = uniqid() . "." . $extensao;
 

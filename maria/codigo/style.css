@@ -1,24 +1,24 @@
 form {
-    background: #fff;
-    padding: 25px;
-    border-radius: 12px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    background: #e09cff;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 4px 12px rgba(252, 85, 85, 0.1);
 }
 
 .form-control {
     border-radius: 8px;
     padding: 12px;
-    border: 1px solid #ced4da;
+    border: 1px solid #307bc5;
 }
 
 .form-control:focus {
-    border-color: #0d6efd;
-    box-shadow: 0 0 0 0.25rem rgba(13,110,253,.25);
+    border-color: #2c4468;
+    box-shadow: 0 0 0 0.25rem rgba(229, 2, 236, 0.25);
 }
 
 .form-label {
     font-weight: 600;
-    color: #333;
+    color: #8612f3;
 }
 
 .btn-primary {
@@ -28,5 +28,5 @@ form {
 }
 
 .btn-primary:hover {
-    background-color: #084298;
+    background-color: #46f013;
 }
